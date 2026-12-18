@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Derah</title>
+</head>
+<body>
+    
+    <script>
+    let price = 500;
+    let quantity = 3;
+    let total = price * quantity;
+    console.log (total);
+
+    let score = 85
+    if (score >= 50) {
+        console.log ("Excellent");
+    }else if (score >= 50 ) {
+        console.log ("Passed");
+    }else { 
+        console.log ("Failed");}
+
+    function greet (name) {
+        console.log ("Hello, " + name);
+    }
+    greet ("Peace");
+    greet ("Derek");
+
+    function add (a, b) {
+        let result = a + b
+        console.log (result)
+    }
+    add (5, 3)
+
+    for (let i = 1; i <= 3; i++) {
+        console.log (i);
+    }
+
+    for (let i = 1; i <= 5; i++) {
+        console.log (i);
+    }
+    let i = 2
+    i++;
+    i++;
+    i++;
+    console.log(i);
+
+    for (let i = 1; i <= 8; i++) {
+        console.log (i);
+    }
+    for (let i = 1; i <= 5; i++) {
+        console.log(i)
+    }
+/*
+    let sutotal = 7000;
+    let discunt = subtotal * 0.10;
+    let finalPrce = subtotal - discount;
+    console.log (discount);
+    console.log (finalPrice);
+
+    let subtotal = 7000;
+    let discount = 0;
+
+    if (subtotal >= 7000) {
+        discount = subtotal * 0.10;
+    }
+    let finalPrice = subtotal - discount;
+
+    console.log ("Discount: N" + discount);
+    console.log ("Amount to pay: N" + finalPrice)
+    */
+   /*let subtotal = 20000;
+   let discount = subtotal * 0.05;
+   let finalPrice = subtotal - discount;
+
+   console.log (discount);
+   console.log (finalPrice);
+   */
+/*  let subtotal = 10000;
+  let discount = subtotal * 0.10;
+  let finalPrice = subtotal - discount;
+  console.log ("Discount: N " + discount);
+  console.log ("Amount to pay " + finalPrice);*/
+/*/let subtotal = 50000;
+
+if (subtotal >= 7000) {
+    console.log ("You qualify for a discount!");
+} else {
+    console.log ("No discount for this purchase. ");
+}*/
+
+let subtotal = 10000;
+let discount = 0;
+let finalPrice = subtotal;
+
+if (subtotal >= 7000) {
+    discount = subtotal * 0.10;
+    finalPrice = subtotal - discount;
+} else {
+    discount = 0;
+    finalPrice = subtotal;
+}
+console.log ("Subtotal: N" + subtotal);
+console.log ("Discount: N" + discount);
+console.log ("FinalPrice: N" + finalPrice);
+
+
+
+
+
+    </script>
+    
+</body>
+</body>
+</html>

@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+
+* {
+box-sizing: border-box;}
+
+body {
+      background-color: lightblue;
+      min-height: 100vh;
+      margin: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: Arial, sans-serif;
+}
+
+/* MAIN CARD */
+.first {
+      width: min(90vw, 450px);
+      height: 550px;
+      background-color: rgb(44, 42, 42);
+      border-radius: 25px;
+      position: relative;
+      padding: 20px;
+      overflow: hidden;
+}
+
+
+/* GREEN COVER */
+.second {
+      width: 100%;
+      height: 170px;
+      background-color: green;
+      border-radius: 25px;
+}
+
+
+/* PROFILE AREA */
+.profile {
+      display: flex;
+      align-items: center;
+      margin-top: -30px;
+      padding: 0 20px;
+      position: relative;
+}
+
+
+/* PROFILE CIRCLE */
+.circle {
+      width: 100px;
+      height: 100px;
+      background-color: white;
+      border-radius: 50%;
+      border: 5px solid rgb(31, 30, 30);
+      flex-shrink: 0;
+}
+
+
+/* NAME + USERNAME */
+.text {
+      color: white;
+      margin-left: 15px;
+}
+
+.p1 {
+      font-size: 16px;
+      margin: 0;
+}
+
+.p2 {
+      font-size: 14px;
+      margin-top: 3px;
+      color: rgb(184, 183, 183);
+}
+
+
+/* FOLLOW BUTTON */
+.bt {
+      width: 100px;
+      height: 40px;
+      margin-left: auto;
+      border-radius: 20px;
+      background-color: black;
+      color: white;
+      border: 2px solid white;
+      transition: 0.3s;
+}
+
+.bt:hover {
+      border-color: black;
+      background-color: white;
+      color: black;
+      cursor: pointer;
+}
+
+
+/* DIVIDER */
+.hr {
+      border-top: 2px solid rgb(228, 227, 227);
+      margin: 25px 20px 0;
+      padding-top: 25px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      text-align: center;
+      gap: 10px;
+}
+
+
+/* NUMBERS */
+.n {
+      font-size: 30px;
+      font-family:'Franklin Gothic Medium','Arial Narrow',Arial,sans-serif;
+      color: rgb(228, 227, 227);
+      margin: 0;
+}
+
+
+/* LABELS */
+.f {
+      color: rgb(228, 227, 227);
+      font-family:'Franklin Gothic Medium','Arial Narrow',Arial,sans-serif;
+      font-size: 15px;
+      margin: 5px 0 0;
+}
+
+
+/* SMALL SCREENS */
+@media (max-width: 400px) {
+
+.first {
+      width: 94vw;
+      height: 550px;
+      padding: 15px;
+}
+
+.second {
+      height: 145px;
+}
+
+.circle {
+      width: 80px;
+      height: 80px;
+}
+
+.profile {
+      padding: 0 10px;
+}
+
+.text {
+      margin-left: 10px;
+}
+
+.p1 {
+      font-size: 14px;
+}
+
+.p2 {
+      font-size: 12px;
+}
+
+.bt {
+      width: 80px;
+      height: 35px;
+      font-size: 12px;
+}
+
+.n {
+      font-size: 23px;
+}
+
+.f {
+      font-size: 12px;
+}
+}
+ 
+.pr {
+      background: linear-gradient(85deg, black,black, white);
+      padding: 7px 20px;
+      border-radius: 50px;
+      width: 410px;
+      margin-top: 40px;
+      border: 2px solid rgb(222, 219, 219);
+      color: white;
+      justify-content: center;
+      display: flex;
+      transition: 0.3s;
+}
+.pr:hover  {
+      background: linear-gradient(85deg, rgb(211, 208, 208),rgb(233, 229, 229), black);
+      color: black;
+}
+.pr:active{
+      opacity: 0.03;
+}
+.pprr {
+    font-size: 20px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    align-items: center;
+
+}
+</style>
+</head>
+
+<body>
+
+      <div class="first">
+
+            <!-- Green cover -->
+
+            <div class="second"></div>
+
+
+            <!-- Profile section -->
+            <div class="profile">
+
+            <div class="circle"></div>
+
+            <div class="text">
+                  <p class="p1"><b>Olivia Rhye</b></p>
+                  <p class="p2">@Oliviar_</p>
+            </div>
+
+            <button class="bt">
+            <b>Follow</b>
+            </button>
+
+      </div>
+
+
+      <!-- Statistics -->
+            <div class="hr">
+
+            <div>
+                  <p class="n">4.9</p>
+                  <p class="f">Rating</p>
+            </div>
+
+            <div>
+                  <p class="n">125</p>
+                  <p class="f">Posts</p>
+            </div>
+
+            <div>
+                  <p class="n">12.4K</p>
+                  <p class="f">Followers</p>
+            </div>
+
+      </div>
+<div class="pr">
+      <p class="pprr">Get in Touch</p>
+</div>
+</div>
+
+
+
+
+</body>
+</html> 
